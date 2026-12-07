@@ -4,7 +4,7 @@
 html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px));height:100%}
 body{position:relative;margin:0;min-height:100%;background:var(--bg);color:var(--ink);font:500 16px/1.5 Orbitron,system-ui,sans-serif;overflow-x:hidden}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-#pattern{position:absolute;inset:0;z-index:-1;background:var(--pattern) center top/var(--pw) var(--ph) repeat-y;opacity:.35}
+#pattern{position:absolute;inset:0;z-index:-1;background:var(--pattern) center top/var(--pw) var(--ph) repeat-y;opacity:.35;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 min(200px,50%),#000 calc(100% - min(200px,50%)),transparent 100%);mask-image:linear-gradient(to right,transparent 0,#000 min(200px,50%),#000 calc(100% - min(200px,50%)),transparent 100%)}
 
 .logo{display:block;background-image:var(--logo);background-repeat:no-repeat}
 .logo-text{height:clamp(37px,4.32vw,62px);aspect-ratio:2714/591;background-size:contain;background-position:left center}
