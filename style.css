@@ -1,4 +1,5 @@
 @font-face{font-family:Orbitron;src:url(assets/fonts/Orbitron-VariableFont_wght.ttf) format("truetype");font-weight:400 900;font-display:swap}
+@font-face{font-family:'Exo 2';src:url(assets/fonts/Exo2-VariableFont_wght.ttf) format('truetype');font-weight:100 900;font-display:swap}
 :root{--bg:#001e1f;--m-de:url("assets/logos/logo-de.png");--img-de:url("assets/img/bar-de.webp");--blur-de:url("assets/img/bar-de-blur.jpg");--img-invite:url("assets/img/bar-invite.webp");--blur-invite:url("assets/img/bar-invite-blur.jpg");--logo-sym:url("assets/logos/logo-oz-symbol.png");--ic-mail:url("assets/icons/icon-mail.png");--ic-ig:url("assets/icons/icon-instagram.png");--ic-in:url("assets/icons/icon-linkedin.png");--m-akiba:url("assets/logos/logo-akiba.png");--img-akiba:url("assets/img/bar-akiba.webp");--blur-akiba:url("assets/img/bar-akiba-blur.jpg");--m-zenos:url("assets/logos/logo-zenos.png");--img-gamescom:url("assets/img/bar-gamescom.webp");--blur-gamescom:url("assets/img/bar-gamescom-blur.jpg");--img-zenosplayer:url("assets/img/bar-zenosplayer.webp");--blur-zenosplayer:url("assets/img/bar-zenosplayer-blur.jpg");--blur-cristales:url("assets/img/bar-cristales-blur.jpg");--blur-camisetas:url("assets/img/bar-camisetas-blur.jpg");--blur-magia:url("assets/img/bar-magia-blur.jpg");--blur-ojo:url("assets/img/bar-ojo-blur.jpg");--blur-pokemon:url("assets/img/bar-pokemon-blur.jpg");--img-magia:url("assets/img/bar-magia.webp");--img-ojo:url("assets/img/bar-ojo.webp");--img-pokemon:url("assets/img/bar-pokemon.webp");--img-camisetas:url("assets/img/bar-camisetas.webp");--img-cristales:url("assets/img/bar-cristales.webp");--m-g2:url("assets/logos/logo-g2.png");--m-olmedo:url("assets/logos/logo-olmedo.png");--m-case:url("assets/logos/logo-case.png");--m-pokemon:url("assets/logos/logo-pokemon.png");--pw:max(100vw,1100px);--ph:calc(var(--pw)*.368181);--pattern:url("assets/patterns/BG_Pattern_1_D01D1D.svg");--red:#ff4d4d;--salmon:#ff6b6b;--ink:#ffd6d6;--logo:url("assets/logos/logo-oz-full.svg");color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 *,*::before,*::after{box-sizing:inherit}
 html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px));height:100%}
@@ -54,7 +55,7 @@ nav a:focus-visible{color:#ffc4c4;outline:2px solid #ffc4c4;outline-offset:4px}
 .desc b{font-weight:700;font-size:clamp(12px,1vw,17px);line-height:1.25;color:#fff}
 .card.open .desc,.card:focus-visible .desc{opacity:1}
 .mark[style*="m-zenos"]{--ms:.9}
-.mark[style*="m-akiba"],.mark[style*="m-de)"]{--ms:.9}
+.mark[style*="m-akiba"],.mark[style*="m-de)"]{--ms:.8}
 .invite .you{position:absolute;left:50%;top:50%;display:block;width:max-content;transform:translate(-50%,-50%) rotate(-30deg);font-weight:700;font-size:calc(var(--w0)*.17);line-height:1.1;text-align:center;color:#fff;mix-blend-mode:soft-light;will-change:transform;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
 .card.invite.open .you,.invite:focus-visible .you{transform:translate(-50%,-50%) rotate(-30deg) scale(1.25)}
 .row.has-open>.invite:not(.open) .you{transform:translate(-50%,-50%) rotate(-30deg) scale(.5)}
@@ -151,6 +152,8 @@ nav a:focus-visible{color:#ffc4c4;outline:2px solid #ffc4c4;outline-offset:4px}
  .info{margin-top:0;height:auto;aspect-ratio:2/3}
  .mark{left:14%;right:14%;width:auto;height:48%;transform:translateY(-50%) scale(var(--sm,1))}
  .mark[style*="m-zenos"]{--sm:.7}
+ .mark[style*="m-akiba"]{--sm:.6},
+ .mark[style*="m-de)"]{--sm:.6}
  .row.has-open>*:not(.open) .mark{transform:translateY(-50%) scale(var(--sm,1))}
  .you{font-size:calc(var(--cw)*.17)}
  .card.invite.open .you{transform:translate(-50%,-50%) rotate(-30deg)}
