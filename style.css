@@ -152,8 +152,8 @@ nav a:focus-visible{color:#ffc4c4;outline:2px solid #ffc4c4;outline-offset:4px}
  .info{margin-top:0;height:auto;aspect-ratio:2/3}
  .mark{left:14%;right:14%;width:auto;height:48%;transform:translateY(-50%) scale(var(--sm,1))}
  .mark[style*="m-zenos"]{--sm:.7}
- .mark[style*="m-akiba"]{--sm:.8}
- .mark[style*="m-de)"]{--sm:.6}
+ .mark[style*="m-akiba"]{--sm:.7}
+ .mark[style*="m-de)"]{--sm:.7}
  .row.has-open>*:not(.open) .mark{transform:translateY(-50%) scale(var(--sm,1))}
  .you{font-size:calc(var(--cw)*.17)}
  .card.invite.open .you{transform:translate(-50%,-50%) rotate(-30deg)}
